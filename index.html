@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Raihan</title>
+    <meta name="description" content="Halaman profil diri santri untuk memenuhi tugas akhir penggabungan materi HTML Bab 1-13.">
+    <link rel="icon" href="icon.png" type="image/x-icon">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px ;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+        }
+        article, section, aside{
+            margin-bottom: 30px;
+        }
+        h1{ 
+            margin: 0; 
+            font-size: 32px;
+        }
+        h2 { 
+            color: #2c3e50; 
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px; 
+            font-size: 16pt;
+        }
+        h3 { 
+            color: #16a085; 
+            font-size: 13pt; 
+        }
+        .gallery-card {
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            background: #fafafa;
+            margin-top: 10px;
+        }
+        .gallery-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+         table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #bdc3c7;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th { background-color: #ecf0f1; }
+        form {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #e0e0e0;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            margin-top: 15px;
+            background-color: #27ae60;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover {
+            background-color: #219653;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 10pt;
+        }
+        footer a {
+            color: #1abc9c;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1> Raihan Nurcahyo </h1>
+        <p style="font-style: italic; color: #bdc3c7;">Santri Masa Kini, Siap Membangun Negri Dengan Teknologi.</p>
+    </header>
+
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian & Hobi</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+    <main>
+        <article id="tentang">
+            <h2>Tentang Saya</h2>
+            <p>
+                Halo! Nama saya <strong style="color: #2980b9; margin: 0;">Raihan Nurcahyo</strong>, seorang santri yang sedang menimba ilmu di Pondok Pesantren Digital. Saat ini saya sangat antusias untuk mempelajari dunia pengembangan web, khususnya bahasa pemrograman JavaScript dan desain halaman menggunakan HTML5.
+            </p>
+            <p>
+                Bagi saya, menjadi santri bukan hambatan untuk menguasai teknologi modern. Saya percaya bahwa dengan kombinasi <em>akhlak yang baik</em> dan <mark>keterampilan digital yang mumpuni</mark>, kita bisa memberikan kontribusi yang jauh lebih besar kepada masyarakat luas.
+            </p>
+        </article>
+
+        <section id="keahlian">
+            <h2>Keahlian & Hobi</h2>
+            <p>Berikut adalah beberapa fokus bidang yang sedang saya pelajari serta kegemaran saya sehari-hari:</p>
+            
+            <h3>Bidang yang Dipelajari</h3>
+            <ul>
+                <li>Dasar-dasar Logika Pemrograman</li>
+                <li>Struktur Semantik HTML5</li>
+                <li>Styling Halaman Web dengan CSS</li>
+            </ul>
+
+            <h3>Target & Langkah Cita-cita</h3>
+            <ol>
+                <li>Menguasai pemrograman JavaScript tingkat lanjut.</li>
+                <li>Membuat proyek web portfolio mandiri yang bermanfaat.</li>
+                <li>Mempublikasikan kode secara konsisten melalui platform GitHub.</li>
+            </ol>
+            
+            <h3>Daftar Prestasi / Jadwal Harian (Tabel Sederhana)</h3>
+            <table border="4">
+                <thead>
+                    <tr style="text-align: center;">
+                        <th>Waktu</th>
+                        <th>Kegiatan Santri</th>
+                        <th>Keterangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="text-align: center;">
+                        <td>04.00 - 06.00</td>
+                        <td>Salat Subuh & Setoran Hafalan</td>
+                        <td>Wajib</td>
+                    </tr>
+                    <tr style="text-align: center;">
+                        <td>08.00 - 11.00</td>
+                        <td>Kelas Coding & Pemrograman Web</td>
+                        <td>Bab 1 - 13</td>
+                    </tr>
+                    <tr style="text-align: center;">
+                        <td>15:30 - 16:20</td>
+                        <td>Tilawah Al-Qur'an & Kajian Sore</td>
+                        <td>Kajian</td>
+                    </tr>
+                    <tr style="text-align: center;">
+                        <td>13.00 - 15.00</td>
+                        <td>Belajar Mandiri & Logika JavaScript</td>
+                        <td>Praktik</td>
+                    </tr>
+                    <tr style="text-align: center;">
+                        <td>19:00 - 22:20</td>
+                        <td>Evaluasi & Mengerjakan Tugas</td>
+                        <td>Latihan</td>
+                    </tr>
+                </tbody>
+                </table>
+        </section>
+
+        <section id="galeri">
+            <div class="gallery-card">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwMz02p59QaIU1nmP5_UY1FgSQWp7tWZYK35i2uWRClk6eZ15tSu5R1K10Pq46kuhQgyA-mQ90KUOTGzGgNf_TK-OKnmxRlts3sjGTEw8z9bi2G_VVi_vze8hZ8u_WrkRNoG72FGQt00s2=s1360-w1360-h1020-rw" alt="Gedung Pondok IT Bantul" class="gallery-img">
+                <p>Gedung belajar tempat saya bereksperimen dengan baris kode.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <aside>
+            <h2>Info Tambahan</h2>
+            <h3 style="margin-bottom: 5px;">Motto Hidup</h3>
+            <p>"Paksa, Terbiasa, Bisa, Luar biasa"</p>
+            <h3>Cita-cita Besar</h3>
+            <p>Menjadi seorang <span style="background-color: #ffeaa7; padding: 2px 5px; border-radius: 3px; font-weight: bold;">Full-Stack Web Developer</span> profesional yang tetap memegang teguh nilai-nilai keagamaan.</p>
+        </aside>
+
+        <hr>
+
+        <section id="kontak">
+            <h2>Hubungi Saya</h2>
+            <form action="#" method="POST">
+                <label Kak untuk="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda..." required>
+
+                <label for="email">Alamat Email:</label>
+                <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+
+                <label for="pesan">Pesan Anda:</label>
+                <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan pesan atau masukan di sini..." required></textarea>
+
+                <input type="submit" value="Kirim Pesan">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Raihan Nurcahyo - Tugas Akhir Bab 1–13. Hak Cipta Dilindungi.</p>
+        <p style="margin-top: 10px;">
+            Hubungi melalui: 
+            <a href="mailto:rhincahy12@example.com">Email Saya</a> | 
+            <a href="tel:+6281234567890">WhatsApp/Telepon</a> | 
+            <!-- Hyperlink Eksternal -->
+            <a href="https://github.com/raihnchy12" target="_blank">Lihat GitHub Saya</a>
+        </p>
+    </footer>
+</body>
+</html>
